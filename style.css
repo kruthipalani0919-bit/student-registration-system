@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    height: 100vh;
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url("https://images.unsplash.com/photo-1523580846011-d3a5bc25702b");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* GLASS CARD */
+.container {
+    width: 420px;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    color: #fff;
+    max-width: 1000px;   /* wider glass card */
+
+
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* FORM */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 0 2px #90caf9;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #1976d2;
+    color: white;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0d47a1;
+}
+
+/* LINKS */
+a {
+    color: #bbdefb;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* TABLE PAGE FIX */
+table {
+    background: white;
+    color: #333;
+}
+/* TABLE FIX INSIDE GLASS CARD */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;   /* prevents overflow */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.9);
+    color: #333;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    word-break: break-word; /* breaks long email */
+}
+
+th {
+    background: #1976d2;
+    color: white;
+}
